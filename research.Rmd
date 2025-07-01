@@ -1,5 +1,5 @@
 ---
-title: " "
+title: ' '
 pagetitle: "Joanna Zyprych-Walczak"
 ---
 
@@ -9,6 +9,25 @@ pagetitle: "Joanna Zyprych-Walczak"
 
 
 ## Selected publications
+
+#### 2023
+
+Gawlik-Dziki, U., Wrzesińska-Krupa, B., Nowak, R., Pietrzak, W., **Zyprych-Walczak, J.**, Obrępalska-Stęplowska, A.(2023). Herbicide resistance status impacts the profile of non-anthocyanin polyphenolics and some phytomedical properties of edible cornflower (Centaurea cyanus L.) flowers. Scientific Reports, 13(1), 11538.
+
+Wertheim-Tysarowska, K., Osipowicz, K., Gielniewski, B., Wojtas, B., Szabelska-Beresewicz, A., **Zyprych-Walczak, J.**, ... Jezela-Stanek, A. (2023). The Epidermal Transcriptome Analysis of a Novel c. 639\_642dup LORICRIN Variant-Delineation of the Loricrin Keratoderma Pathology. Int. J. Mol. Sci., 24(11), 9459}, doi: https://doi.org/10.3390/ijms24119459
+
+#### 2022
+
+
+Szabelska-Beresewicz, A., **Zyprych-Walczak, J.**, Okoniewski M. (2022). Difficult genes due to aligners and their impact on RNA-seq analysis. Scientific reports.
+
+Niedziela, G., Szabelska-Beręsewicz, A., **Zyprych-Walczak, J.**, Graczyk, M. (2022). Application of edgeR and DESeq2 methods in plant experiments based on RNA-seq technology. Biometrical Letters, 2(59),127--139.
+
+
+Nowacka-Woszuk, J., Stachowiak, M., Szczerbal, I., Szydlowski, M., Szabelska-Beresewicz, A., **Zyprych-Walczak, J.**, …  Switonski, M.} (2022). Whole genome sequencing identifies a missense polymorphism in PADI6 associated with testicular/ovotesticular XX disorder of sex development in dogs. Genomics, 114(4), 110389
+
+
+Sobek, Z., Rozanska-Zawieja, J., Siatkowski, I., Szabelska-Beresewicz, A., **Zyprych-Walczak, J.**(2022). Assessment of the accuracy of selected models used to estimate the heritability coefficient in a cattle population. Animal Science and Genetics, 18(1)
 
 #### 2021
 
